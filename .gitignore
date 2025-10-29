@@ -1,0 +1,39 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Archivos del sistema
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Configuración de IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Archivos de base de datos locales
+*.db
+*.sqlite
+
+# Archivos de entorno y credenciales
+.env
+.env.*
+
+# Carpeta de dependencias o builds
+dist/
+build/
+*.egg-info/
+
+# Archivos no relevantes
+requirements-lock.txt
+.env
